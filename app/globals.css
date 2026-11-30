@@ -21,3 +21,9 @@
     display: none;           
   }
 }
+
+li.underlinePath{
+  color: #f7742e;
+  text-decoration: underline;
+  text-underline-offset: 8px;
+}
