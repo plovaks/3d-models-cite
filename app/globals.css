@@ -12,6 +12,7 @@
   body {
     font-family: var(--font-montserrat), sans-serif;
   }
+  
 }
 
 @utility no-scrollbar {

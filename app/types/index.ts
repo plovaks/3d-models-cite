@@ -29,10 +29,7 @@ export type CategoryLayoutProps = Readonly<{
 }>
 
 export type CategoryProps = {
-  params: Promise <
-  {
-    id:string
-  }>
+    params: Promise<{ category: string }>
 }
 
 export type ModelDetailPageProps = {
@@ -41,6 +38,10 @@ export type ModelDetailPageProps = {
     }>
 }
 
+
+export type GetModelsParams = {
+    category?: string
+}
 
 export type ModelCardProps = {
     model: Model
