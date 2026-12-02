@@ -38,6 +38,11 @@ export type ModelDetailPageProps = {
     }>
 }
 
+export type ModelsPageProps = {
+    searchParams: {
+        q?: string
+    }
+}
 
 export type GetModelsParams = {
     category?: string
